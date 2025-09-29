@@ -1,0 +1,233 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+}
+
+/* Product Detail Block */
+.product-detail {
+  margin: 0 auto;
+  /* background-color: #ffffff; */
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #FAFAFA
+}
+
+/* Header Block */
+.product-detail__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  /* background-color: #ffffff;
+  border-bottom: 1px solid #f0f0f0; */
+}
+
+.product-detail__back-btn,
+.product-detail__menu-btn {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: #333333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.product-detail__back-btn:hover,
+.product-detail__menu-btn:hover {
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.product-detail__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #323232;
+  margin: 0;
+}
+
+/* Image Container Block */
+.product-detail__image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.product-detail__image {
+  /* max-width: 200px; */
+  aspect-ratio: 1/1;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Content Block */
+.product-detail__content {
+  padding: 24px 20px;
+  background-color: #ffffff;
+  border-radius: 48px;
+}
+
+/* Product Info Block */
+.product-detail__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.product-detail__name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333333;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.product-detail__price {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ff9500;
+  line-height: 1.2;
+}
+
+.product-detail__meta {
+  color: #999999;
+  font-size: 14px;
+  margin: 0 0 32px 0;
+}
+
+/* Description Block */
+.product-detail__description {
+  margin-bottom: 32px;
+}
+
+.product-detail__section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333333;
+  margin: 0 0 12px 0;
+}
+
+.product-detail__description-text {
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.product-detail__read-more {
+  background: none;
+  border: none;
+  color: #ff9500;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 4px;
+}
+
+.product-detail__read-more:hover {
+  text-decoration: underline;
+}
+
+/* Size Section Block */
+.product-detail__size-section {
+  margin-bottom: 40px;
+}
+
+.product-detail__size-options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.product-detail__size-option {
+  padding: 12px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px;
+  background-color: #ffffff;
+  color: #666666;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.product-detail__size-option:hover {
+  border-color: #ff9500;
+  color: #ff9500;
+}
+
+.product-detail__size-option--selected {
+  border-color: #ff9500;
+  background-color: #ff9500;
+  color: #ffffff;
+}
+
+.product-detail__size-option--selected:hover {
+  background-color: #e6850e;
+  border-color: #e6850e;
+}
+
+/* Actions Block */
+.product-detail__actions {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.product-detail__wishlist-btn {
+  width: 56px;
+  height: 56px;
+  border: 2px solid #ff9500;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #ff9500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.product-detail__wishlist-btn:hover {
+  background-color: #ff9500;
+  color: #ffffff;
+}
+
+.product-detail__add-to-cart {
+  flex: 1;
+  height: 56px;
+  background-color: #ff9500;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.product-detail__add-to-cart:hover {
+  background-color: #e6850e;
+}
+
+/* Responsive adjustments */
+@media (max-width: 320px) {
+  .product-detail__content {
+    padding: 20px 16px;
+  }
+
+  .product-detail__header {
+    padding: 12px 16px;
+  }
+
+  .product-detail__name,
+  .product-detail__price {
+    font-size: 28px;
+  }
+}
